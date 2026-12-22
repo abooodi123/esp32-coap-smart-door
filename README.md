@@ -1,8 +1,12 @@
 # ESP32-S3 Smart Door with CoAP
 
-A door controller that limits how many people can be in a store. An ESP32-S3 asks a server for permission before it opens the entrance, using CoAP, a lightweight web protocol for small devices.
+A door controller that limits how many people can be in a store. The door asks a server for permission before it lets anyone in, using CoAP, a lightweight web protocol for small devices.
 
-![The door controller on a breadboard](docs/exit.jpg)
+**Built with:** MicroPython, Python, CoAP over UDP, ESP32-S3
+
+![The light turns from red to cyan when the exit button is pressed](docs/exit.gif)
+
+*Someone leaves: pressing the exit button opens the exit door, and the light turns from red to cyan.*
 
 ## How it works
 
