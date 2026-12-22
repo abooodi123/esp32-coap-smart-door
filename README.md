@@ -6,7 +6,7 @@ A door controller that limits how many people can be in a store. The door asks a
 
 ![The light turns from red to cyan when the exit button is pressed](docs/exit.gif)
 
-*Someone leaves: pressing the exit button opens the exit door, and the light turns from red to cyan.*
+*Someone leaves: pressing the exit button opens the exit door, and the light turns from red to cyan. Recorded with an earlier version of the code.*
 
 ## How it works
 
